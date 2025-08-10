@@ -1,0 +1,19 @@
+<suite name="bstackdemo Automation1 Suite">
+  <test name="Automation Tests1">
+    <classes>
+      <class name="Tests.loginTest"/>
+      <class name="Tests.addToCartTest"/>
+      <class name="Tests.checkoutTest"/>
+      <methods>
+		<include name = "validLogin"></include>
+		<include name = "invalidLogin"></include>
+		<include name = "emptyCredential"></include>
+		<include name = "AddSingleItem"></include>
+		<include name = "AddMultipleItem"></include>
+		<include name = "RemoverProduct"></include>
+		<include name = "PlaceOrder"></include>
+		<include name = "NegativeTest"></include>
+		</methods>
+    </classes>
+  </test>
+</suite>
